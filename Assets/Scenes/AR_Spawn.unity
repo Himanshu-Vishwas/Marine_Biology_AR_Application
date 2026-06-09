@@ -1495,7 +1495,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_CameraToFace: {fileID: 0}
   m_ObjectPrefabs:
-  - {fileID: 4453940279303841996, guid: bc7e531fb95106340bce2fe5db5d235a, type: 3}
+  - {fileID: 4453940279303841996, guid: b478e6b596e4f418daf2f058f330a21e, type: 3}
   - {fileID: 3946059540106289001, guid: f75771a9451896346a82588395896f4d, type: 3}
   - {fileID: 5339196913876125393, guid: b6a4109a061a32142925fd1b792511bb, type: 3}
   m_SpawnVisualizationPrefab: {fileID: 0}

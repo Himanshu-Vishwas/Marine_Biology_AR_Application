@@ -126,7 +126,7 @@ public sealed class ARSpawnTapFallback : MonoBehaviour
         }
 
         var index = objectSpawner.spawnOptionIndex;
-        return index < 0 || index >= objectSpawner.objectPrefabs.Count || objectSpawner.objectPrefabs[index] != null;
+        return index >= 0 && index < objectSpawner.objectPrefabs.Count && objectSpawner.objectPrefabs[index] != null;
     }
 
     private void NormalizeLatestSpawnedObject()
@@ -196,11 +196,8 @@ public sealed class ARSpawnTapFallback : MonoBehaviour
                 return true;
             }
 
-            var graphic = result.gameObject.GetComponent<Graphic>();
-            if (graphic != null && graphic.raycastTarget && graphic.color.a > 0.1f)
-            {
-                return true;
-            }
+            // Some AR canvases contain full-screen decorative graphics with raycast targets.
+            // Only actual controls should block a world placement tap.
         }
 
         return false;

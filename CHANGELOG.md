@@ -76,5 +76,15 @@
 - Re-enabled renderers on newly spawned AR_Spawn objects so selected models cannot spawn hidden.
 - Built the next release with Android version name `0.2.7` and version code `14`.
 
+### 2026-06-09 octopus placement repair
+- Repaired the first AR_Spawn/octopus slot that was blocked by a missing nested `octoreal` prefab reference.
+- Pointed the first AR_Spawn model slot directly at the valid Blue Ring Octopus prefab so taps on scanned surfaces instantiate a real model.
+- Replaced the broken OctoPrefab nested model reference with the imported Blue Ring Octopus model reference.
+- Copied the provided `octoreal.blend` and `OctoPrefab.prefab` source files into dedicated AR Spawner asset folders.
+- Rewired the AR_Spawn scene to use the cleaned `Assets/ARSpawner/Prefabs/OctoPrefab.prefab` first slot.
+- Tightened AR_Spawn tap validation so invalid model indexes cannot silently fail placement.
+- Stopped decorative/full-screen UI graphics from blocking AR_Spawn world placement taps.
+- Built the next release with Android version name `0.2.8` and version code `15`.
+
 ### Known release note
 - The generated APK is installable for device testing. A Play Store upload normally requires a signed release AAB or APK using the project keystore and valid store metadata.
